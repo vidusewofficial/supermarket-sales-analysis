@@ -1,0 +1,28 @@
+# Dark navy theme for the SuperMart dashboard.
+[theme]
+base = "dark"
+primaryColor = "#7c3aed"
+backgroundColor = "#0a0f2c"
+secondaryBackgroundColor = "#151d45"
+textColor = "#e6e9f5"
+borderColor = "#263066"
+linkColor = "#a5b4fc"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+baseRadius = "12px"
+headingFontWeights = [800, 700, 700, 600, 600, 600]
+chartCategoricalColors = ["#338ced", "#e76624", "#00a888", "#d28e05", "#e24d8b", "#0aac23"]
+dataframeHeaderBackgroundColor = "#1b2456"
+paddingTop = "1.5rem"
+
+[theme.sidebar]
+backgroundColor = "#0e1438"
+secondaryBackgroundColor = "#1a2252"
+textColor = "#e6e9f5"
+borderColor = "#263066"
+primaryColor = "#7c3aed"
+linkColor = "#a5b4fc"
+codeTextColor = "#e6e9f5"
+codeBackgroundColor = "#1a2252"
+
+[client]
+toolbarMode = "minimal"
