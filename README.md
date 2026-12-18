@@ -4,7 +4,7 @@ An end-to-end data analysis and business-intelligence project on real supermarke
 transactions: data validation and cleaning, exploratory analysis, evidence-based
 recommendations, and an interactive **Streamlit + Plotly** dashboard.
 
-**Live demo:** https://github.com/vidusewofficial/supermarket-sales-analysis
+**Live demo:**  https://supermarket-sales-analysis-vidusew.streamlit.app/
 ![Dashboard overview](assets/screenshots/dashboard.png)
 
 ---
